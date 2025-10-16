@@ -1,5 +1,8 @@
 Photoshop templates for creating 2XKO Top 8 Graphics with character and fuse icons included and pre-placed. Just enable the layer in photoshop for each character and fuse, then export the image.
 
+Example Image:
+<img width="1700" height="2200" alt="example" src="https://github.com/user-attachments/assets/b848fb4d-ef57-4a9c-92ea-a59b8d5ab093" />
+
 Currently Includes:
 * Vertical and Horizontal Styles
 * All characters and fuses as of 10-16-25
@@ -7,7 +10,10 @@ Currently Includes:
 
 To be added:
 * Player Name text placeholders
+
+
 * More layouts
 * Safe zone template for horizontal layout
 
 [Download Zip File](https://github.com/lukejcraig25/2XKO-TOP8/archive/refs/heads/main.zip)
+
