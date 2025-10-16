@@ -1,7 +1,7 @@
 Photoshop templates for creating 2XKO Top 8 Graphics with character and fuse icons included and pre-placed. Just enable the layer in photoshop for each character and fuse, then export the image.
 
 Example Image:
-<img width="1700" height="2200" alt="example" src="https://github.com/user-attachments/assets/b848fb4d-ef57-4a9c-92ea-a59b8d5ab093" />
+<img width="700" height="1200" alt="example" src="https://github.com/user-attachments/assets/b848fb4d-ef57-4a9c-92ea-a59b8d5ab093" />
 
 Currently Includes:
 * Vertical and Horizontal Styles
